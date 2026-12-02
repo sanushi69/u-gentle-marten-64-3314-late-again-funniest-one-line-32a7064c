@@ -1,0 +1,5 @@
+Tuan Muda's instruction for make.fun bounties (monitor cron, standing rules 2026-11-22 18:00 WIB): Watch make.fun for new bounties and work the eligible ones without asking first. Only free bounties; no X, TikTok, YouTube or other social accounts needed (GitHub is fine). Before building, check the bounty's leaderboard and analyse the top 10 entries as lessons for what wins. Build the entry, then bundle the transcripts, check, fix failures, and submit. If an approval card appears and Tuan Muda does not answer within 1 minute, proceed and treat it as approved. Routine make.fun warnings are handled the same way. Only stop for something genuinely dangerous (deleting data, paying money, leaking credentials). After a successful submission, report the result in the Make.fun side chat.
+
+This prompt file is for: u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c — "Late Again: Funniest One-Line Excuse" ($2, deadline 2026-12-03T16:30:00Z / 23:30 WIB 3 Dec). Text bounty, GitHub-backed repo entry.
+
+Task: write one funny one-line excuse (under 160 characters) for being late to work again, as a small program (main.py) that writes the line to /output/entry.txt.
